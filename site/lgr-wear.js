@@ -15,9 +15,9 @@ const OPT=Object.freeze({
  hair:["none","short","swept","mid_curtain","mid","wavy","wavy_curtain","long","long_curtain"],
  hairColor:["black","navy","brown","chestnut","blonde","red","white","pink"],
  skin:["porcelain","light","tan","medium","brown","deep"],
- top:["nude","tee","tee_long","tee_graphic","shirt","shirt_tie","cardigan","cardigan_dots"],
+ top:["nude","tee","tee_v4","tee_long","tee_graphic","shirt","shirt_tie","cardigan","cardigan_dots"],
  topColor:["charcoal","white","navy","red","green","mustard","sky","pink"],
- pants:["nude","trousers","trousers_ripped","baggy","baggy_ripped"],
+ pants:["nude","trousers","trousers_v4","trousers_ripped","baggy","baggy_ripped"],
  pantsColor:["slate","night","denim","khaki","olive","grey"],
  shoes:["nude","shoes","sneakers","boots","hightops"],
  shoesColor:["walnut","black","white","red","navy","tan"]});

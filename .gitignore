@@ -23,3 +23,17 @@ build/
 
 # LGR-1 Mahluk Hidup outfit sheets (Bergerak / Beraksi / LGRActor)
 !site/media/lgr1/mh-wear/**
+
+# Ellen preview art on preview/njh-sync-decisions-20261122 (otherwise *.png / *.gif ignore these new files)
+!assets/street_buildings/props/id200_transport_*.png
+!assets/street_buildings/props/park-bench_*.png
+!assets/street_buildings/props/park-table_*.png
+!assets/street_buildings/taman/park-bench_*.png
+!assets/street_buildings/taman/park-table_*.png
+!assets/street_buildings/kampung/id200_publik_wc_umum_kumuh_*.png
+!assets/indonesia_interiors/ellen_wc_v4/**
+!assets/item_temuan/loak-v2-preview/**
+!assets/environment/ellen-env-r1/**
+!site/media/v6p-act-preview/**
+!site/media/v6p/top/tee_v4*.png
+!site/media/v6p/pants/trousers_v4*.png

@@ -1,0 +1,1802 @@
+{
+  "title": "Namanya Juga Hidup the Game · KS26 native environment R1",
+  "status": "Native PNG/GIF/timing exports + versioned static terrain review, NOT deployed",
+  "projection": {
+    "type": "iso-2:1",
+    "tilePixels": [
+      64,
+      32
+    ],
+    "tileFootprint": [
+      1,
+      1
+    ],
+    "pivot": [
+      32,
+      16
+    ],
+    "anchor_n": [
+      32,
+      0
+    ]
+  },
+  "counts": {
+    "staticTileDesigns": 17,
+    "staticDirectionalPNGs": 27,
+    "animatedLoops": 7,
+    "animationFrames": 56,
+    "addedTerrainCells": 198,
+    "sourcePaletteOpaqueColorsUsed": 17
+  },
+  "palette": {
+    "grass": [
+      "#1A6A3A",
+      "#22894A",
+      "#2A9E52",
+      "#4FB36B",
+      "#86E59A"
+    ],
+    "soil": [
+      "#3D2A1E",
+      "#6B4F3A",
+      "#766B59",
+      "#9B866F",
+      "#C3AD8D"
+    ],
+    "concrete": [
+      "#535969",
+      "#788197",
+      "#8D97A8",
+      "#A7B2C4",
+      "#C7CFDC"
+    ],
+    "gang": [
+      "#535969",
+      "#766B59",
+      "#9D9A91",
+      "#B8B2A8",
+      "#C8BC9F"
+    ],
+    "metal": [
+      "#15151F",
+      "#1C2330",
+      "#2A3242",
+      "#3A4458",
+      "#5A6577"
+    ],
+    "water": [
+      "#2A3242",
+      "#2A5266",
+      "#3D7A80",
+      "#6FA9A9",
+      "#A7B2C4"
+    ]
+  },
+  "sprites": [
+    {
+      "id": "ks26_env_grass_0",
+      "kind": "grass_0",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/grass_0_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_grass_1",
+      "kind": "grass_1",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/grass_1_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_grass_2",
+      "kind": "grass_2",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/grass_2_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_grass_3",
+      "kind": "grass_3",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/grass_3_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_grass_4",
+      "kind": "grass_4",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/grass_4_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_grass_5",
+      "kind": "grass_5",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/grass_5_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_gang_concrete",
+      "kind": "gang_concrete",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/gang_concrete_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_drain_straight",
+      "kind": "drain_straight",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/drain_straight_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        },
+        "se": {
+          "file": "tiles/drain_straight_se.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_drain_corner",
+      "kind": "drain_corner",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/drain_corner_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        },
+        "se": {
+          "file": "tiles/drain_corner_se.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_drain_tee",
+      "kind": "drain_tee",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/drain_tee_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        },
+        "se": {
+          "file": "tiles/drain_tee_se.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_drain_cover",
+      "kind": "drain_cover",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/drain_cover_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        },
+        "se": {
+          "file": "tiles/drain_cover_se.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_drain_grate",
+      "kind": "drain_grate",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/drain_grate_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        },
+        "se": {
+          "file": "tiles/drain_grate_se.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_canal_bank",
+      "kind": "canal_bank",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/canal_bank_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        },
+        "se": {
+          "file": "tiles/canal_bank_se.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_canal_bank_corner",
+      "kind": "canal_bank_corner",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/canal_bank_corner_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        },
+        "se": {
+          "file": "tiles/canal_bank_corner_se.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_canal_outer_corner",
+      "kind": "canal_outer_corner",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/canal_outer_corner_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        },
+        "se": {
+          "file": "tiles/canal_outer_corner_se.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_pond_shore",
+      "kind": "pond_shore",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/pond_shore_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        },
+        "se": {
+          "file": "tiles/pond_shore_se.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "id": "ks26_env_pond_corner",
+      "kind": "pond_corner",
+      "footprint": [
+        1,
+        1
+      ],
+      "variants": {
+        "sw": {
+          "file": "tiles/pond_corner_sw.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        },
+        "se": {
+          "file": "tiles/pond_corner_se.png",
+          "size": [
+            64,
+            32
+          ],
+          "pivot": [
+            32,
+            16
+          ]
+        }
+      }
+    }
+  ],
+  "animations": [
+    {
+      "id": "water_sw",
+      "footprint": [
+        1,
+        1
+      ],
+      "frameSize": [
+        64,
+        32
+      ],
+      "pivot": [
+        32,
+        16
+      ],
+      "frames": [
+        "animations/water_sw/frame_00.png",
+        "animations/water_sw/frame_01.png",
+        "animations/water_sw/frame_02.png",
+        "animations/water_sw/frame_03.png",
+        "animations/water_sw/frame_04.png",
+        "animations/water_sw/frame_05.png",
+        "animations/water_sw/frame_06.png",
+        "animations/water_sw/frame_07.png"
+      ],
+      "sheet": "animations/water_sw/sheet_8x1.png",
+      "grid": [
+        8,
+        1
+      ],
+      "frameDurationMs": 120,
+      "loopDurationMs": 960,
+      "loop": true,
+      "previewGIF": "animations/water_sw/preview.gif",
+      "runtimeStatus": "Tool-agnostic timing export; not a supported Semesta animation registration."
+    },
+    {
+      "id": "drain_straight_sw",
+      "footprint": [
+        1,
+        1
+      ],
+      "frameSize": [
+        64,
+        32
+      ],
+      "pivot": [
+        32,
+        16
+      ],
+      "frames": [
+        "animations/drain_straight_sw/frame_00.png",
+        "animations/drain_straight_sw/frame_01.png",
+        "animations/drain_straight_sw/frame_02.png",
+        "animations/drain_straight_sw/frame_03.png",
+        "animations/drain_straight_sw/frame_04.png",
+        "animations/drain_straight_sw/frame_05.png",
+        "animations/drain_straight_sw/frame_06.png",
+        "animations/drain_straight_sw/frame_07.png"
+      ],
+      "sheet": "animations/drain_straight_sw/sheet_8x1.png",
+      "grid": [
+        8,
+        1
+      ],
+      "frameDurationMs": 120,
+      "loopDurationMs": 960,
+      "loop": true,
+      "previewGIF": "animations/drain_straight_sw/preview.gif",
+      "runtimeStatus": "Tool-agnostic timing export; not a supported Semesta animation registration."
+    },
+    {
+      "id": "drain_straight_se",
+      "footprint": [
+        1,
+        1
+      ],
+      "frameSize": [
+        64,
+        32
+      ],
+      "pivot": [
+        32,
+        16
+      ],
+      "frames": [
+        "animations/drain_straight_se/frame_00.png",
+        "animations/drain_straight_se/frame_01.png",
+        "animations/drain_straight_se/frame_02.png",
+        "animations/drain_straight_se/frame_03.png",
+        "animations/drain_straight_se/frame_04.png",
+        "animations/drain_straight_se/frame_05.png",
+        "animations/drain_straight_se/frame_06.png",
+        "animations/drain_straight_se/frame_07.png"
+      ],
+      "sheet": "animations/drain_straight_se/sheet_8x1.png",
+      "grid": [
+        8,
+        1
+      ],
+      "frameDurationMs": 120,
+      "loopDurationMs": 960,
+      "loop": true,
+      "previewGIF": "animations/drain_straight_se/preview.gif",
+      "runtimeStatus": "Tool-agnostic timing export; not a supported Semesta animation registration."
+    },
+    {
+      "id": "canal_bank_sw",
+      "footprint": [
+        1,
+        1
+      ],
+      "frameSize": [
+        64,
+        32
+      ],
+      "pivot": [
+        32,
+        16
+      ],
+      "frames": [
+        "animations/canal_bank_sw/frame_00.png",
+        "animations/canal_bank_sw/frame_01.png",
+        "animations/canal_bank_sw/frame_02.png",
+        "animations/canal_bank_sw/frame_03.png",
+        "animations/canal_bank_sw/frame_04.png",
+        "animations/canal_bank_sw/frame_05.png",
+        "animations/canal_bank_sw/frame_06.png",
+        "animations/canal_bank_sw/frame_07.png"
+      ],
+      "sheet": "animations/canal_bank_sw/sheet_8x1.png",
+      "grid": [
+        8,
+        1
+      ],
+      "frameDurationMs": 120,
+      "loopDurationMs": 960,
+      "loop": true,
+      "previewGIF": "animations/canal_bank_sw/preview.gif",
+      "runtimeStatus": "Tool-agnostic timing export; not a supported Semesta animation registration."
+    },
+    {
+      "id": "canal_bank_se",
+      "footprint": [
+        1,
+        1
+      ],
+      "frameSize": [
+        64,
+        32
+      ],
+      "pivot": [
+        32,
+        16
+      ],
+      "frames": [
+        "animations/canal_bank_se/frame_00.png",
+        "animations/canal_bank_se/frame_01.png",
+        "animations/canal_bank_se/frame_02.png",
+        "animations/canal_bank_se/frame_03.png",
+        "animations/canal_bank_se/frame_04.png",
+        "animations/canal_bank_se/frame_05.png",
+        "animations/canal_bank_se/frame_06.png",
+        "animations/canal_bank_se/frame_07.png"
+      ],
+      "sheet": "animations/canal_bank_se/sheet_8x1.png",
+      "grid": [
+        8,
+        1
+      ],
+      "frameDurationMs": 120,
+      "loopDurationMs": 960,
+      "loop": true,
+      "previewGIF": "animations/canal_bank_se/preview.gif",
+      "runtimeStatus": "Tool-agnostic timing export; not a supported Semesta animation registration."
+    },
+    {
+      "id": "pond_shore_sw",
+      "footprint": [
+        1,
+        1
+      ],
+      "frameSize": [
+        64,
+        32
+      ],
+      "pivot": [
+        32,
+        16
+      ],
+      "frames": [
+        "animations/pond_shore_sw/frame_00.png",
+        "animations/pond_shore_sw/frame_01.png",
+        "animations/pond_shore_sw/frame_02.png",
+        "animations/pond_shore_sw/frame_03.png",
+        "animations/pond_shore_sw/frame_04.png",
+        "animations/pond_shore_sw/frame_05.png",
+        "animations/pond_shore_sw/frame_06.png",
+        "animations/pond_shore_sw/frame_07.png"
+      ],
+      "sheet": "animations/pond_shore_sw/sheet_8x1.png",
+      "grid": [
+        8,
+        1
+      ],
+      "frameDurationMs": 120,
+      "loopDurationMs": 960,
+      "loop": true,
+      "previewGIF": "animations/pond_shore_sw/preview.gif",
+      "runtimeStatus": "Tool-agnostic timing export; not a supported Semesta animation registration."
+    },
+    {
+      "id": "pond_shore_se",
+      "footprint": [
+        1,
+        1
+      ],
+      "frameSize": [
+        64,
+        32
+      ],
+      "pivot": [
+        32,
+        16
+      ],
+      "frames": [
+        "animations/pond_shore_se/frame_00.png",
+        "animations/pond_shore_se/frame_01.png",
+        "animations/pond_shore_se/frame_02.png",
+        "animations/pond_shore_se/frame_03.png",
+        "animations/pond_shore_se/frame_04.png",
+        "animations/pond_shore_se/frame_05.png",
+        "animations/pond_shore_se/frame_06.png",
+        "animations/pond_shore_se/frame_07.png"
+      ],
+      "sheet": "animations/pond_shore_se/sheet_8x1.png",
+      "grid": [
+        8,
+        1
+      ],
+      "frameDurationMs": 120,
+      "loopDurationMs": 960,
+      "loop": true,
+      "previewGIF": "animations/pond_shore_se/preview.gif",
+      "runtimeStatus": "Tool-agnostic timing export; not a supported Semesta animation registration."
+    }
+  ],
+  "newTerrainCells": [
+    {
+      "c": 102,
+      "r": 20,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 20,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 20,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 20,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 20,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 20,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 21,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 21,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 21,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 21,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 21,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 21,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 22,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 22,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 22,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 22,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 22,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 22,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 23,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 23,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 23,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 23,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 23,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 23,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 24,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 24,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 24,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 24,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 24,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 24,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 25,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 25,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 25,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 25,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 25,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 25,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 26,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 26,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 26,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 26,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 26,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 26,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 27,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 27,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 27,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 27,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 27,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 27,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 28,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 28,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 28,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 28,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 28,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 28,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 29,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 29,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 29,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 29,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 29,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 29,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 30,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 30,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 30,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 30,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 30,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 30,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 31,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 31,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 31,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 31,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 31,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 31,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 32,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 32,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 32,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 32,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 32,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 32,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 33,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 33,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 33,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 33,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 33,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 33,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 34,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 34,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 34,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 34,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 34,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 34,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 35,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 35,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 35,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 35,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 35,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 35,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 36,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 36,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 36,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 36,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 36,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 36,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 37,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 37,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 37,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 37,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 37,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 37,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 38,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 38,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 38,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 38,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 38,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 38,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 39,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 39,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 39,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 39,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 39,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 39,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 40,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 40,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 40,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 40,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 40,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 40,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 41,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 41,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 41,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 41,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 41,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 41,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 42,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 42,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 42,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 42,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 42,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 42,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 43,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 43,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 43,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 43,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 43,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 43,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 44,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 44,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 44,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 44,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 44,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 44,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 45,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 45,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 45,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 45,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 45,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 45,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 46,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 46,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 46,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 46,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 46,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 46,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 47,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 47,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 47,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 47,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 47,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 47,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 48,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 48,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 48,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 48,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 48,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 48,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 49,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 49,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 49,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 49,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 49,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 49,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 50,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 50,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 50,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 50,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 50,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 50,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 51,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 51,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 51,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 51,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 51,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 51,
+      "type": "sidewalk"
+    },
+    {
+      "c": 102,
+      "r": 52,
+      "type": "drain"
+    },
+    {
+      "c": 103,
+      "r": 52,
+      "type": "river"
+    },
+    {
+      "c": 104,
+      "r": 52,
+      "type": "river"
+    },
+    {
+      "c": 105,
+      "r": 52,
+      "type": "river"
+    },
+    {
+      "c": 106,
+      "r": 52,
+      "type": "river"
+    },
+    {
+      "c": 107,
+      "r": 52,
+      "type": "sidewalk"
+    }
+  ],
+  "checks": [
+    "Every original R2 terrain cell retained unchanged",
+    "All PNG opaque colors belong to existing native v6b material ramps",
+    "Alpha 0/255 only; no anti-aliasing",
+    "Fixed iso 2:1 camera and unit tile footprints",
+    "8 unique ripple phases; 120 ms per frame / 960 ms loop"
+  ],
+  "compatibility": [
+    "Terrain uses only existing grass/sidewalk/drain/river types. No unsupported runtime animation field added. City review is not browser-import/load validated; no import-city UI was found.",
+    "New static catalog entries use existing schema and stay unpublished; package-relative sprite paths require editor registration/asset hosting before live rendering.",
+    "Existing renderer may draw its own static river/drain graphics. Exported texture PNGs and ripple sheets are not automatically applied by Drive sync.",
+    "GIFs are visual previews with opaque matte; runtime PNG frames preserve transparency.",
+    "New canal is in the eastern extension, outside original roads/parks/building lots, following R2 dense district. No physics or water mechanics added.",
+    "Grass variants have no shrubs/flowers; existing house sprites may contain unchanged baked small potted plants.",
+    "Reference photos cited in R2 manifest were studied but not copied into artwork or redistributed."
+  ],
+  "sourceCity": "R2 city review",
+  "sourceCitySHA256": "fb5d14a1139bceb2ffcdc4c52ef97cd2fb96673bdf9c07a031c50ecf0fdd6650",
+  "runtimeAnimationDependency": "A supported animation importer/renderer hook is needed to use frame arrays/timing in live Semesta. No code change made."
+}

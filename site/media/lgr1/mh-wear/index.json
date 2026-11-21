@@ -12,7 +12,7 @@
  ],
  "frame": "idle 0",
  "base": "official-2",
- "note": "Baked from the retired V6P atlases by tools/bake_lgr_wear.py; tops/pants/shoes refit to the official LGR-1 base; key colours, mapped by site/lgr-wear.js.",
+ "note": "Baked from the retired V6P atlases by tools/bake_lgr_wear.py; tops/pants/shoes refit to the official LGR-1 base; key colours, mapped by site/lgr-wear.js. Preview addition 2026-11-22: tee_v4 + trousers_v4 phase 1 on official-8/official-9 LGR bases. Phase 2 outfits are not included.",
  "items": [
   "top/cardigan",
   "top/cardigan_back",
@@ -42,6 +42,12 @@
   "top/tee_long_back",
   "top/tee_long_back_f",
   "top/tee_long_f",
+  "top/tee_v4",
+  "top/tee_v4_f",
+  "top/tee_v4_under",
+  "top/tee_v4_under_f",
+  "top/tee_v4_under_own",
+  "top/tee_v4_under_own_f",
   "pants/baggy",
   "pants/baggy_f",
   "pants/baggy_ripped",
@@ -50,6 +56,12 @@
   "pants/trousers_f",
   "pants/trousers_ripped",
   "pants/trousers_ripped_f",
+  "pants/trousers_v4",
+  "pants/trousers_v4_f",
+  "pants/trousers_v4_under",
+  "pants/trousers_v4_under_f",
+  "pants/trousers_v4_under_own",
+  "pants/trousers_v4_under_own_f",
   "shoes/boots",
   "shoes/boots_f",
   "shoes/hightops",
@@ -423,6 +435,90 @@
    "sha256": "10ec78173a1a097db36df9cbe4cf7ad2cdd97ea902e037405bf9b9a819ce95c7",
    "refit": false,
    "movedPx": 0
+  },
+  "top/tee_v4": {
+   "sha256": "1d113b8f08500178e2d14f54dc0d781c55707bcc208dc4cab9ba81f07ff8e689",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "top/tee_v4_f": {
+   "sha256": "a44b596ae46bf2ad5ef990488ae089cb5346b9ceae2606138e9060fa2bb757a7",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "top/tee_v4_under": {
+   "sha256": "5c6a707aeba07db3d186d486437355ef1ad4f13c84fbdc279ee792a640d3019f",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "top/tee_v4_under_f": {
+   "sha256": "2b0c8fe6e4ee734a8534c4d3de4fcfd8b9171c19efb4b4a486e42b491519d7b5",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "top/tee_v4_under_own": {
+   "sha256": "da3efd58910526ec23739919a16922deb0f0c70dfbbcd4996dd249c0348b34b7",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "top/tee_v4_under_own_f": {
+   "sha256": "9b279ac41a5e688d9d19aca723de37304a8ceb9439f326fa0591da7a8139ad26",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "pants/trousers_v4": {
+   "sha256": "f6fca2847dbcd5d8ea2e426c41d930d5e17a85587191284c6755bb706fb21679",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "pants/trousers_v4_f": {
+   "sha256": "752607d1eeb9a4c08d7e46e618a0377f84640b13c220dbfcaabafea4dac18153",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "pants/trousers_v4_under": {
+   "sha256": "b87aeff3be75cab0370852b26d207906a3443f4a4e74d178782bb3e80b3f6f99",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "pants/trousers_v4_under_f": {
+   "sha256": "b87aeff3be75cab0370852b26d207906a3443f4a4e74d178782bb3e80b3f6f99",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "pants/trousers_v4_under_own": {
+   "sha256": "bfafbfe4b07db2141737fd6df4801d14bc407fdee6395a381abd136593dbf8af",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
+  },
+  "pants/trousers_v4_under_own_f": {
+   "sha256": "bfafbfe4b07db2141737fd6df4801d14bc407fdee6395a381abd136593dbf8af",
+   "refit": false,
+   "movedPx": 0,
+   "preview": "ellen-lgr-wear-phase1",
+   "note": "tee_v4 / trousers_v4 phase 1 (preview). _under strips need compositor injection; main strips are selectable."
   }
  }
 }
