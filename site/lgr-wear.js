@@ -48,6 +48,14 @@ function strip(path){
  const p=new Promise((res)=>{const im=new Image();im.onload=()=>res(im);im.onerror=()=>res(null);im.src=(root.LGRDB_BASE||"")+"media/lgr1/mh-wear/"+path+".png"});
  strips.set(path,p);return p;
 }
+function previewStrip(path){
+ const base=root.LGR_WEAR_PHASE1_BASE||"";
+ if(!base)return Promise.resolve(null);
+ const url=base.replace(/\/?$/,"/")+path+".png";
+ if(strips.has("preview|"+url))return strips.get("preview|"+url);
+ const p=new Promise((res)=>{const im=new Image();im.onload=()=>res(im);im.onerror=()=>res(null);im.src=url});
+ strips.set("preview|"+url,p);return p;
+}
 /* New canonical wardrobe: ONLY approved Pakaian v2 tied to current Genesis rig.
  * Hair retains the old art fallback because its head geometry was preserved.
  * Tops, pants, shoes, glasses and facial do NOT fall back to retired V6P art.
@@ -106,6 +114,10 @@ async function activeStrip(path,gender){
   }
  }
  if(compatible(saved))return imageForMaster(saved,path,"approved");
+ if(/tee_v4|trousers_v4/.test(path)){
+  const preview=await previewStrip(path);
+  if(preview)return preview;
+ }
  return category==="hair"?strip(path):null;
 }
 function clearCache(){strips.clear();approvedRefs.clear()}
@@ -117,11 +129,16 @@ async function layers(spec,gender,tone){
  if(ch.pants!=="nude")files.pants="pants/"+ch.pants+f;
  if(ch.shoes!=="nude")files.shoes="shoes/"+ch.shoes+f;
  if(ch.hair!=="none"){files.hair_back="hair/"+ch.hair+"_back";files.hair_front="hair/"+ch.hair+"_front"}
+ const underOf={};
+ if(ch.top==="tee_v4")underOf.top="top/tee_v4_under"+f;
+ if(ch.pants==="trousers_v4")underOf.pants="pants/trousers_v4_under"+f;
  const out={};
  for(const [layer,path] of Object.entries(files)){
   const im=await activeStrip(path,gender);if(!im)continue;out[layer]={};
+  const under=underOf[layer]?await activeStrip(underOf[layer],gender):null;
   for(let di=0;di<4;di++){
    const c=document.createElement("canvas");c.width=64;c.height=112;const g=c.getContext("2d",{willReadFrequently:true});
+   if(under)g.drawImage(under,di*64,0,64,112,0,0,64,112);
    g.drawImage(im,di*64,0,64,112,0,0,64,112);const d=g.getImageData(0,0,64,112);recolor(d.data,M);
    let any=false;for(let i=3;i<d.data.length;i+=4)if(d.data[i]){any=true;break}
    if(!any)continue;g.putImageData(d,0,0);out[layer][DIRS[di]]=c.toDataURL("image/png");

@@ -92,12 +92,13 @@ function spec(profile){
  // profiles created before the wardrobe refit. Unapproved old category styles
  // visually fall back to the matching base rather than becoming invisible.
  const s={top:"tee",pants:"trousers",shoes:"shoes"};
+ const phase1={top:new Set(["tee_v4"]),pants:new Set(["trousers_v4"])};
  for(const [key,legacy] of [["top","topStyle"],["pants","pantsStyle"],["shoes","shoesStyle"]]){
   const value=a[legacy];
   if(value==="nude"||value==="none"){delete s[key];continue}
   if(value&&value!=="custom"){
    const approved={top:"tee",pants:"trousers",shoes:"shoes"}[key];
-   s[key]=approved;
+   s[key]=phase1[key]&&phase1[key].has(value)?value:approved;
   }
  }
  if(a.hairStyle&&!["custom","nude","none"].includes(a.hairStyle))s.hair=a.hairStyle;
