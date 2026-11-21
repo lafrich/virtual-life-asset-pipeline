@@ -37,3 +37,7 @@ build/
 !site/media/v6p-act-preview/**
 !site/media/v6p/top/tee_v4*.png
 !site/media/v6p/pants/trousers_v4*.png
+!assets/street_buildings/kampung/rumah_kampung_a_*.png
+!assets/street_buildings/kampung/rumah_kampung_d_*.png
+!assets/street_buildings/kampung/id_warteg_sederhana_*.png
+!assets/street_buildings/pasar_loak/toko_loak_*.png

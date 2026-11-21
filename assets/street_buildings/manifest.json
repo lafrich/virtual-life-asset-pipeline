@@ -955,15 +955,15 @@
    "group": "loak",
    "size": [
     264,
-    238
+    245
    ],
    "pivot": [
     120,
-    178
+    185
    ],
    "anchor_n": [
     112,
-    118
+    125
    ],
    "footprint": [
     4,
@@ -986,22 +986,24 @@
      3.4,
      2.65
     ]
-   }
+   },
+   "door_px": 84,
+   "note_r1": "door/opening raised: +7 rows inserted at door-head level; same ground pivot, same footprint"
   },
   "toko_loak_se": {
    "file": "pasar_loak/toko_loak_se.png",
    "group": "loak",
    "size": [
     240,
-    238
+    245
    ],
    "pivot": [
     120,
-    178
+    185
    ],
    "anchor_n": [
     128,
-    118
+    125
    ],
    "footprint": [
     4,
@@ -1024,7 +1026,9 @@
      2.65,
      3.4
     ]
-   }
+   },
+   "door_px": 84,
+   "note_r1": "door/opening raised: +7 rows inserted at door-head level; same ground pivot, same footprint"
   },
   "warung_madura_sw": {
    "file": "kampung/warung_madura_sw.png",
@@ -1077,44 +1081,48 @@
    "group": "kampung",
    "size": [
     222,
-    222
+    244
    ],
    "pivot": [
     99,
-    172
+    194
    ],
    "anchor_n": [
     102,
-    122
+    144
    ],
    "footprint": [
     3,
     3.2
    ],
    "facing": "sw",
-   "note": "rumah kampung: tembok krem pudar, genteng, pagar besi hijau, pot hijau"
+   "note": "rumah kampung: tembok krem pudar, genteng, pagar besi hijau, pot hijau",
+   "door_px": 85,
+   "note_r1": "door/opening raised: +22 rows inserted at door-head level; same ground pivot, same footprint"
   },
   "rumah_kampung_a_se": {
    "file": "kampung/rumah_kampung_a_se.png",
    "group": "kampung",
    "size": [
     206,
-    222
+    244
    ],
    "pivot": [
     107,
-    172
+    194
    ],
    "anchor_n": [
     104,
-    122
+    144
    ],
    "footprint": [
     3,
     3.2
    ],
    "facing": "se",
-   "note": "rumah kampung: tembok krem pudar, genteng, pagar besi hijau, pot hijau"
+   "note": "rumah kampung: tembok krem pudar, genteng, pagar besi hijau, pot hijau",
+   "door_px": 86,
+   "note_r1": "door/opening raised: +22 rows inserted at door-head level; same ground pivot, same footprint"
   },
   "rumah_kampung_b_sw": {
    "file": "kampung/rumah_kampung_b_sw.png",
@@ -1209,44 +1217,48 @@
    "group": "kampung",
    "size": [
     254,
-    238
+    260
    ],
    "pivot": [
     115,
-    180
+    202
    ],
    "anchor_n": [
     102,
-    122
+    144
    ],
    "footprint": [
     4,
     3.2
    ],
    "facing": "sw",
-   "note": "rumah kampung: tembok hijau pudar, genteng, motor parkir, pagar"
+   "note": "rumah kampung: tembok hijau pudar, genteng, motor parkir, pagar",
+   "door_px": 85,
+   "note_r1": "door/opening raised: +22 rows inserted at door-head level; same ground pivot, same footprint"
   },
   "rumah_kampung_d_se": {
    "file": "kampung/rumah_kampung_d_se.png",
    "group": "kampung",
    "size": [
     238,
-    238
+    260
    ],
    "pivot": [
     123,
-    180
+    202
    ],
    "anchor_n": [
     136,
-    122
+    144
    ],
    "footprint": [
     4,
     3.2
    ],
    "facing": "se",
-   "note": "rumah kampung: tembok hijau pudar, genteng, motor parkir, pagar"
+   "note": "rumah kampung: tembok hijau pudar, genteng, motor parkir, pagar",
+   "door_px": 86,
+   "note_r1": "door/opening raised: +22 rows inserted at door-head level; same ground pivot, same footprint"
   },
   "rumah_kampung_e_sw": {
    "file": "kampung/rumah_kampung_e_sw.png",
